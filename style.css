@@ -59,7 +59,7 @@ select {
 input:focus,
 select:focus {
     border-color: #1976d2;
-    box-shadow: 0 0 5px rgba(25, 118, 210, 0.3);
+    box-shadow: 0 0 5px rgba(195, 104, 30, 0.3);
 }
 
 /* ปุ่มเลือกเพศ */
@@ -96,7 +96,7 @@ button[type="reset"] {
 }
 
 button[type="reset"]:hover {
-    background-color: #e64a19;
+    background-color: #ffbaa5;
 }
 
 /* ปรับขนาดสำหรับโทรศัพท์ */
