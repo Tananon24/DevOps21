@@ -81,12 +81,12 @@ button {
 
 /* ปุ่มส่งใบสมัคร */
 button[type="submit"] {
-    background-color: #1976d2;
+    background-color: #CCCCFF;
     color: white;
 }
 
 button[type="submit"]:hover {
-    background-color: #0d47a1;
+    background-color: #9dbceb;
 }
 
 /* ปุ่มยกเลิก */
